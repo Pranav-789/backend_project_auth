@@ -1,0 +1,15 @@
+{
+  "name": "project_management",
+  "version": "1.0.0",
+  "description": "a project management application",
+  "license": "ISC",
+  "author": "Pranav-789",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}
